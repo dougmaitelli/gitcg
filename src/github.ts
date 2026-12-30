@@ -36,7 +36,7 @@ export async function fetchGH(username: string): Promise<UserStats> {
       const when =
         secs === null ? "in a minute" : secs < 60 ? `in ${secs}s` : `in ${Math.ceil(secs / 60)}m`;
 
-      throw new Error(`Rate limit hit — try again ${when}`);
+      throw new Error(`Rate limit hit. Try again ${when}`);
     }
 
     throw new Error(`GitHub error ${ur.status}`);

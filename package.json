@@ -13,8 +13,8 @@
     "lint:fix": "eslint --fix src/ && prettier --write \"src/\" \"*.{js,ts,json}\""
   },
   "devDependencies": {
-    "@typescript-eslint/eslint-plugin": "^8.77.0",
-    "@typescript-eslint/parser": "^8.77.0",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "@typescript-eslint/parser": "^8.79.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
@@ -26,6 +26,6 @@
     "vite-plugin-singlefile": "^2.3.4"
   },
   "dependencies": {
-    "html-to-image": "^2.3.20"
+    "html-to-image": "^2.3.90"
   }
 }

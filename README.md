@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="GiTCG — GitHub Profile Cards" width="100%">
+  <img src="assets/banner.png" alt="GiTCG: GitHub Profile Cards" width="100%">
 </p>
 
 Generate a trading card from any GitHub profile. Score is calculated from real stats fetched via the GitHub API and the card is rendered as a single self-contained HTML file.
